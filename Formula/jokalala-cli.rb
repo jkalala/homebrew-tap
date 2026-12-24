@@ -1,28 +1,28 @@
 class JokalalaCli < Formula
   desc "Jokalala static code security analyzer CLI"
   homepage "https://jokalala.com"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/jkalala/jokalala-releases/releases/download/cli-v0.4.0/jokalala-0.4.0-darwin-arm64.tar.gz"
-      sha256 "3f8c5a83f79d682311e681ec26e788db56caabab9d0c8e7c836ddef4459c72d8"
+      url "https://github.com/jkalala/jokalala-releases/releases/download/cli-v0.4.1/jokalala-0.4.1-darwin-arm64.tar.gz"
+      sha256 "05c74b25de1e87cc85649ec8255eee1e5bd9fefab644bfa20d6db92a1d4426e5"
     end
     on_intel do
-      url "https://github.com/jkalala/jokalala-releases/releases/download/cli-v0.4.0/jokalala-0.4.0-darwin-x64.tar.gz"
-      sha256 "059407343acc6f7b795b9cb29da4690beac146081e083f8e84486707b485ca03"
+      url "https://github.com/jkalala/jokalala-releases/releases/download/cli-v0.4.1/jokalala-0.4.1-darwin-x64.tar.gz"
+      sha256 "64808f1070daaf78e0ec76bc13ad195435e7834b534183be625322443b57319f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jkalala/jokalala-releases/releases/download/cli-v0.4.0/jokalala-0.4.0-linux-arm64.tar.gz"
-      sha256 "652328aa2345f25a43707622724bdf9424b2eaf8a452bd26b122228454128443"
+      url "https://github.com/jkalala/jokalala-releases/releases/download/cli-v0.4.1/jokalala-0.4.1-linux-arm64.tar.gz"
+      sha256 "853069d98fe9de9fe1504c38da4d082ff7e202b723cd1c4cf79137fbd853606e"
     end
     on_intel do
-      url "https://github.com/jkalala/jokalala-releases/releases/download/cli-v0.4.0/jokalala-0.4.0-linux-x64.tar.gz"
-      sha256 "eaf5fce81df7808fc32b0943f9dbee5ac9dbf6197892c5a22f3e8e9d716a699a"
+      url "https://github.com/jkalala/jokalala-releases/releases/download/cli-v0.4.1/jokalala-0.4.1-linux-x64.tar.gz"
+      sha256 "c23e5ddfe9d99ad51f9378a1c974fe96bbe8369c032760099ab537eb661b3a8d"
     end
   end
 
