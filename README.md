@@ -27,6 +27,6 @@ Homebrew checks each file against the SHA-256 recorded in [`Formula/jokalala-cli
 
 The source repository `jkalala/jokalala` is private. Public installs use this tap, npm, Scoop, or the [release mirror](https://github.com/jkalala/jokalala-releases).
 
-Other published CLI channels: npm `0.4.4`, Scoop `0.4.4`, GitHub Action `1.0.4` (CLI `0.4.4`), GHCR `0.4.4`, PyPI `0.4.4`. WinGet has no community package.
+Other published CLI channels: npm `0.4.4`, Scoop `0.4.4`, GitHub Action `1.0.4` (CLI `0.4.4`), GHCR `0.4.4`, PyPI `0.4.4`. WinGet `Jokalala.JokalalaCLI` currently serves `0.3.9`.
 
 `jkalala` is the project's GitHub namespace. Support: support@jokalala.com
